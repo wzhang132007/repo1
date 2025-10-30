@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diatom Image Display</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+
+        .image-wrapper {
+            margin: 30px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .diatom-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .diatom-image:hover {
+            transform: scale(1.02);
+        }
+
+        .info {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .info h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .info p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .subtitle {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Diatom Image Gallery</h1>
+        <p class="subtitle">Microscopic Beauty of Aquatic Life</p>
+
+        <div class="image-wrapper">
+            <img src="6b45d884jw6dfd3t54o5nj.jpg" alt="Diatom microscope image" class="diatom-image">
+        </div>
+
+        <div class="info">
+            <h2>About Diatoms</h2>
+            <p>
+                Diatoms are a major group of microalgae found in the oceans, waterways, and soils of the world.
+                They are one of the most common types of phytoplankton and play a crucial role in aquatic ecosystems.
+            </p>
+            <p>
+                These single-celled organisms are encased in a unique cell wall made of silica (hydrated silicon dioxide),
+                called a frustule. These frustules display a wide variety of intricate and beautiful patterns,
+                making diatoms popular subjects for microscopy.
+            </p>
+            <p>
+                Diatoms are responsible for producing about 20% of the oxygen on Earth through photosynthesis,
+                making them essential contributors to our planet's atmosphere and carbon cycle.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
